@@ -13,7 +13,7 @@ Aplicacion Java Swing para administrar productos, existencias, ventas y tickets 
 
 ## Base de datos
 
-1. Abre XAMPP y inicia **MySQL**.
+1. Abre XAMPP e inicia **MySQL**.
 2. Abre `http://localhost/phpmyadmin`.
 3. La aplicacion crea automaticamente la base configurada, las tablas y los productos iniciales si el usuario MySQL tiene permisos.
 4. Si necesitas importar el esquema manualmente, crea o selecciona primero la base configurada en `config/inventory.properties` y luego importa `src/sql/schema.sql`.
